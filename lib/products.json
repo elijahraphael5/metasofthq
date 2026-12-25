@@ -1,0 +1,445 @@
+[
+  {
+    "slug": "lazamailer",
+    "name": "LazaMailer",
+    "layer": "saas",
+    "need": "LazaMailer",
+    "headline": "Email on your own domain.",
+    "intro": "LazaMailer gives each person in a company a mailbox on the company’s domain, with calendar, contacts and file storage. It opens in a browser and can be installed on a phone.",
+    "short": "Mailboxes on your company’s domain, with calendar, contacts and files.",
+    "alt": "An inbox with a new message arriving",
+    "metaTitle": "LazaMailer: business email on your own domain",
+    "metaDescription": "LazaMailer gives each person in a company a mailbox on its own domain, with calendar, contacts and file storage. An admin creates and suspends mailboxes.",
+    "isApp": true,
+    "features": [
+      [
+        "Mail",
+        "Threads, search, drafts, tags and folders."
+      ],
+      [
+        "Snooze and schedule",
+        "Hide a message until you need it, or set one to send later."
+      ],
+      [
+        "Rules",
+        "Move, tag or mark new mail as it arrives."
+      ],
+      [
+        "Calendar, contacts and drive",
+        "Events, addresses and files open with the same sign-in as your mail."
+      ],
+      [
+        "New-mail alerts",
+        "A notification in the browser, or from the app on your phone."
+      ],
+      [
+        "Admin page",
+        "Create a mailbox for a staff member or a customer. Suspend it when they leave."
+      ],
+      [
+        "Sign-in details",
+        "Each person is emailed their sign-in details when their mailbox is created."
+      ],
+      [
+        "Moving old mail",
+        "We connect your domain, give you the DNS records to add and help bring your old mail across."
+      ],
+      [
+        "Other mail apps",
+        "Phone and desktop mail apps can connect by IMAP and SMTP where your setup has them turned on."
+      ]
+    ],
+    "site": {
+      "name": "mailer.lazasend.com",
+      "url": "https://mailer.lazasend.com/"
+    },
+    "note": "",
+    "steps": [
+      [
+        "Domain",
+        "We connect your domain with you and give you the DNS records to add."
+      ],
+      [
+        "Mailboxes",
+        "Your admin adds a mailbox for each person."
+      ],
+      [
+        "Sign-in",
+        "Each person is emailed their sign-in details."
+      ],
+      [
+        "Use",
+        "Mail, calendar, contacts and drive open in the browser or on the phone."
+      ]
+    ],
+    "questions": [
+      [
+        "Can we move from our current email?",
+        "Yes. We connect your domain and help you bring your old mail across."
+      ],
+      [
+        "Can customers have a mailbox too?",
+        "Yes. Your admin can create one for a customer and suspend it at any time."
+      ],
+      [
+        "Where do people sign in?",
+        "At webmail.lazasend.com, or at mail. on your company’s domain once it is connected."
+      ]
+    ]
+  },
+  {
+    "slug": "lazasend",
+    "name": "LazaSend",
+    "layer": "saas",
+    "need": "LazaSend",
+    "headline": "Send email from your app.",
+    "intro": "LazaSend sends receipts, sign-in codes, reminders and notices from your company’s own domain. It keeps a log of what happened to each email.",
+    "short": "Sends receipts, sign-in codes and reminders from your app, and logs what happened to each one.",
+    "alt": "Envelopes moving along belts through a gate",
+    "metaTitle": "LazaSend: transactional email API",
+    "metaDescription": "LazaSend sends receipts, sign-in codes, reminders and notices from your own domain, by API or dashboard, with a delivery log for every email.",
+    "isApp": true,
+    "features": [
+      [
+        "API",
+        "Send an email with one HTTPS call and a key, from any programming language."
+      ],
+      [
+        "Dashboard",
+        "Write and send a single email without code."
+      ],
+      [
+        "Your domain",
+        "Emails come from an address on your domain. We set up SPF, DKIM and DMARC with you."
+      ],
+      [
+        "Delivery log",
+        "Each email is listed as sent, failed, bounced or suppressed, with the reason if something went wrong."
+      ],
+      [
+        "Bounces",
+        "An address that bounces for good goes on a suppression list, and later emails to it are skipped."
+      ],
+      [
+        "Webhooks",
+        "Your app is told when an email is sent, bounced or suppressed. Each call is signed."
+      ],
+      [
+        "API keys",
+        "Make a key for each app. A key can only send email, and you can revoke it at any time."
+      ],
+      [
+        "Recipients",
+        "Up to 50 for each message, with cc, bcc and reply-to."
+      ],
+      [
+        "Usage",
+        "See how many emails you have sent this month against your plan, with daily totals."
+      ]
+    ],
+    "site": {
+      "name": "lazasend.com",
+      "url": "https://lazasend.com/"
+    },
+    "note": "",
+    "steps": [
+      [
+        "Domain",
+        "We set up your domain with you and check its records."
+      ],
+      [
+        "Check",
+        "Our team does a short check of each new account before it sends to customers."
+      ],
+      [
+        "Connect",
+        "Your billing system, website or app calls the API with its key."
+      ],
+      [
+        "Follow",
+        "You see what happened to each email in the log."
+      ]
+    ],
+    "questions": [
+      [
+        "Can it send newsletters?",
+        "Not yet. LazaSend is for one-to-one emails such as receipts, reminders and sign-in codes."
+      ],
+      [
+        "Does it have an SMTP server?",
+        "Not at the moment. It sends through its API and the dashboard."
+      ],
+      [
+        "Which address do the emails come from?",
+        "An address on your company’s domain. It is noreply@ unless you choose another."
+      ]
+    ]
+  },
+  {
+    "slug": "lazabooks",
+    "name": "Lazabooks",
+    "layer": "saas",
+    "need": "Lazabooks",
+    "headline": "Invoicing and an online shop.",
+    "intro": "Lazabooks is an app for businesses. Use it to invoice customers and to sell online.",
+    "short": "Invoicing and an online shop for businesses.",
+    "alt": "An invoice beside a bar chart and shop stock",
+    "metaTitle": "Lazabooks: invoicing and online shop",
+    "metaDescription": "Lazabooks is an app for businesses. Create invoices, send them to customers, and sell products in an online shop.",
+    "isApp": true,
+    "features": [
+      [
+        "Invoicing",
+        "Create invoices and send them to your customers."
+      ],
+      [
+        "Online shop",
+        "List your products and sell them online."
+      ]
+    ],
+    "site": null,
+    "note": "",
+    "steps": [],
+    "questions": []
+  },
+  {
+    "slug": "ispdock",
+    "name": "ISPDock",
+    "layer": "saas",
+    "need": "ISPDock",
+    "headline": "Billing and network management for ISPs.",
+    "intro": "ISPDock is an app for internet service providers in Nigeria. Billing, payments, customers, support and MikroTik routers are under one login.",
+    "short": "Billing, payments, customers, support and MikroTik routers for internet service providers.",
+    "alt": "A network mast connected to the homes around it",
+    "metaTitle": "ISPDock: ISP billing and management software",
+    "metaDescription": "ISPDock handles billing, payments, customers, support and MikroTik routers for internet service providers in Nigeria, under one login.",
+    "isApp": true,
+    "features": [
+      [
+        "Billing",
+        "Invoices go out on each renewal date and receipts are emailed. It also makes credit notes, quotations and statements."
+      ],
+      [
+        "Payments",
+        "Card, bank transfer, USSD, Monnify and OPay. The money goes straight to the ISP’s own account."
+      ],
+      [
+        "Cut-off and reconnect",
+        "A connection is suspended when the bill is due and comes back when it is paid."
+      ],
+      [
+        "Customer portal",
+        "Customers see their plan, bills and data used. They can pay, renew and ask for help."
+      ],
+      [
+        "Support",
+        "Portal chats, customer emails and tickets are in one inbox, beside the customer’s plan and bills."
+      ],
+      [
+        "Router checks",
+        "Each router is checked every 30 seconds. Your team gets a Telegram, Slack or email alert when one stops answering."
+      ],
+      [
+        "Diagnostics",
+        "Checks a customer’s account, login, session, router and signal, and lists what is wrong."
+      ],
+      [
+        "Network map",
+        "Draw your sites and fibre. Mark a cut and see which customers are behind it."
+      ],
+      [
+        "Fibre",
+        "Monitors Huawei and ZTE OLTs, with weak-signal alarms for each ONU."
+      ],
+      [
+        "Hotspot and data caps",
+        "Sell time and data vouchers. Slow down or cap heavy users by plan."
+      ],
+      [
+        "Technician jobs",
+        "Technicians get installs and repairs on their phone, and add photos and a signature."
+      ],
+      [
+        "Stock",
+        "Routers and ONUs are tracked by serial number, from the warehouse to the customer’s home."
+      ],
+      [
+        "Accounting",
+        "Invoices and payments post to double-entry books. Exports to QuickBooks, Xero and Zoho."
+      ],
+      [
+        "Broadcasts",
+        "Send customers email, SMS and WhatsApp messages."
+      ],
+      [
+        "Zones and partners",
+        "Split staff by area, and work out commission for partners on the customers in their zones."
+      ],
+      [
+        "Company email",
+        "Mailboxes such as support@ on the ISP’s own domain, with webmail."
+      ],
+      [
+        "API and webhooks",
+        "Read customers, invoices and payments from other tools, and get told when an invoice is paid."
+      ],
+      [
+        "Your name and domain",
+        "Staff and customers sign in on your domain. Your logo is on the emails and invoices."
+      ]
+    ],
+    "site": {
+      "name": "ispdock.com",
+      "url": "https://www.ispdock.com/"
+    },
+    "note": "Some of these are only on the larger plans.",
+    "steps": [
+      [
+        "Customers",
+        "You send a spreadsheet, and your customers and their plans are imported."
+      ],
+      [
+        "Routers",
+        "We connect your MikroTik routers and give you the commands to paste in."
+      ],
+      [
+        "Domain",
+        "You add the listed records, so the app and email run on your domain."
+      ],
+      [
+        "Training",
+        "Your staff learn it first. Then customers get their portal logins."
+      ]
+    ],
+    "questions": [
+      [
+        "Which routers does it work with?",
+        "MikroTik on RouterOS 6 or 7, for PPPoE, static IP, hotspot and MAC logins. Other devices can be monitored by ping and ports. Huawei and ZTE fibre OLTs are supported on the Enterprise plan."
+      ],
+      [
+        "Does the customers’ money go through ISPDock?",
+        "No. The ISP connects its own Paystack, Monnify or OPay account, and payments go straight to it."
+      ],
+      [
+        "Can we keep our own domain?",
+        "Yes. You add one record at your domain provider, and staff and customers use addresses on your domain."
+      ],
+      [
+        "Do engineers still need Winbox?",
+        "Less on each larger plan. On Enterprise, the router is opened only on the day it is set up."
+      ],
+      [
+        "Is the data backed up?",
+        "Yes. The database is backed up every day, and a copy is kept off the server."
+      ]
+    ]
+  },
+  {
+    "slug": "strata",
+    "name": "Strata",
+    "layer": "paas",
+    "need": "Strata",
+    "headline": "Hosting for apps, from code.",
+    "intro": "Strata is a hosting platform for developers. You bring the code, and Strata builds it and runs it.",
+    "short": "Hosting for developers. You bring the code and Strata runs it.",
+    "alt": "Layers of a platform with an app landing on top",
+    "metaTitle": "Strata: app hosting for developers",
+    "metaDescription": "Strata is a hosting platform for developers. You bring the code, and Strata builds it and runs it. Metasoft maintains the servers.",
+    "isApp": true,
+    "features": [
+      [
+        "Deploy",
+        "Send your code to Strata and it builds the app."
+      ],
+      [
+        "Hosting",
+        "Strata runs the app. We maintain the servers it runs on."
+      ]
+    ],
+    "site": null,
+    "note": "",
+    "steps": [],
+    "questions": []
+  },
+  {
+    "slug": "monitoring",
+    "name": "Monitoring",
+    "layer": "paas",
+    "need": "monitoring",
+    "headline": "See the state of your apps and servers.",
+    "intro": "Our observability and monitoring system collects information from your systems and shows it in one place.",
+    "short": "Shows which apps and servers are running, slow or down.",
+    "alt": "A field of moving bars with one spiking in orange",
+    "metaTitle": "App and server monitoring",
+    "metaDescription": "Metasoft’s monitoring and observability system shows which apps and servers are running, slow or down, and what a system was doing before a fault.",
+    "isApp": true,
+    "features": [
+      [
+        "Monitoring",
+        "Shows which apps and servers are running, slow or down."
+      ],
+      [
+        "Observability",
+        "Shows what a system was doing, so your team can look for the cause of a fault."
+      ]
+    ],
+    "site": null,
+    "note": "",
+    "steps": [],
+    "questions": []
+  },
+  {
+    "slug": "browlk",
+    "name": "Browlk",
+    "layer": "iaas",
+    "need": "Browlk",
+    "headline": "Cloud infrastructure.",
+    "intro": "Browlk sells servers, storage and networking in the cloud. You decide what runs on them, and we maintain the machines.",
+    "short": "Cloud servers, storage and networking, on demand.",
+    "alt": "Server racks with blinking lights and storage blocks",
+    "metaTitle": "Browlk: cloud servers, storage and networking",
+    "metaDescription": "Browlk provides servers, storage and networking in the cloud. You decide what runs on them, and Metasoft maintains the machines.",
+    "isApp": true,
+    "features": [
+      [
+        "Servers",
+        "Cloud servers that you control."
+      ],
+      [
+        "Storage and networking",
+        "Space for your data, and the connections between your servers."
+      ]
+    ],
+    "site": null,
+    "note": "",
+    "steps": [],
+    "questions": []
+  },
+  {
+    "slug": "servers",
+    "name": "Servers",
+    "layer": "iaas",
+    "need": "a server",
+    "headline": "We sell servers.",
+    "intro": "Tell us what the server has to run, and we’ll send you a price.",
+    "short": "We sell servers.",
+    "alt": "Three rack servers stacked with blinking lights",
+    "metaTitle": "Buy a server for your office or data centre",
+    "metaDescription": "Metasoft sells servers for offices, sites and data centres. Tell us what the server has to run, and we send you a price.",
+    "isApp": false,
+    "features": [
+      [
+        "Sales",
+        "Buy a server for your office, site or data centre. It belongs to you."
+      ],
+      [
+        "Network and firewall",
+        "We also install networks and configure firewalls, if the server needs them."
+      ]
+    ],
+    "site": null,
+    "note": "",
+    "steps": [],
+    "questions": []
+  }
+]
