@@ -4,9 +4,9 @@
     "name": "LazaMailer",
     "layer": "saas",
     "need": "LazaMailer",
-    "headline": "Email on your own domain.",
-    "intro": "LazaMailer gives each person in a company a mailbox on the company’s domain, with calendar, contacts and file storage. It opens in a browser and can be installed on a phone.",
-    "short": "Mailboxes on your company’s domain, with calendar, contacts and files.",
+    "headline": "Your company, at its own address.",
+    "intro": "LazaMailer gives everyone in your company a mailbox on your own domain, with calendar, contacts and file storage behind a single sign-in. Your admin runs it all from one page.",
+    "short": "Business email on your own domain, with calendar, contacts and drive.",
     "alt": "An inbox with a new message arriving",
     "metaTitle": "LazaMailer: business email on your own domain",
     "metaDescription": "LazaMailer gives each person in a company a mailbox on its own domain, with calendar, contacts and file storage. An admin creates and suspends mailboxes.",
@@ -92,9 +92,9 @@
     "name": "LazaSend",
     "layer": "saas",
     "need": "LazaSend",
-    "headline": "Send email from your app.",
-    "intro": "LazaSend sends receipts, sign-in codes, reminders and notices from your company’s own domain. It keeps a log of what happened to each email.",
-    "short": "Sends receipts, sign-in codes and reminders from your app, and logs what happened to each one.",
+    "headline": "Every email, accounted for.",
+    "intro": "LazaSend delivers the messages your business depends on: receipts, sign-in codes, reminders and notices. They go out from your own domain, and you can see what happened to each one.",
+    "short": "Receipts, sign-in codes and reminders from your app, with a record of every one.",
     "alt": "Envelopes moving along belts through a gate",
     "metaTitle": "LazaSend: transactional email API",
     "metaDescription": "LazaSend sends receipts, sign-in codes, reminders and notices from your own domain, by API or dashboard, with a delivery log for every email.",
@@ -180,9 +180,9 @@
     "name": "Lazabooks",
     "layer": "saas",
     "need": "Lazabooks",
-    "headline": "Invoicing and an online shop.",
-    "intro": "Lazabooks is an app for businesses. Use it to invoice customers and to sell online.",
-    "short": "Invoicing and an online shop for businesses.",
+    "headline": "Send the invoice. Open the shop.",
+    "intro": "Lazabooks puts getting paid and selling online in the same place. Invoice your customers, list your products and run both from one app.",
+    "short": "Invoicing and an online shop, in one app.",
     "alt": "An invoice beside a bar chart and shop stock",
     "metaTitle": "Lazabooks: invoicing and online shop",
     "metaDescription": "Lazabooks is an app for businesses. Create invoices, send them to customers, and sell products in an online shop.",
@@ -194,7 +194,7 @@
       ],
       [
         "Online shop",
-        "List your products and sell them online."
+        "List your products and take your business online."
       ]
     ],
     "site": null,
@@ -207,9 +207,9 @@
     "name": "ISPDock",
     "layer": "saas",
     "need": "ISPDock",
-    "headline": "Billing and network management for ISPs.",
-    "intro": "ISPDock is an app for internet service providers in Nigeria. Billing, payments, customers, support and MikroTik routers are under one login.",
-    "short": "Billing, payments, customers, support and MikroTik routers for internet service providers.",
+    "headline": "One dock for the whole ISP.",
+    "intro": "ISPDock brings an internet service provider’s billing, payments, customers, support and MikroTik network under one login. Built for ISPs in Nigeria.",
+    "short": "Billing, payments, customers, support and network for internet providers, under one login.",
     "alt": "A network mast connected to the homes around it",
     "metaTitle": "ISPDock: ISP billing and management software",
     "metaDescription": "ISPDock handles billing, payments, customers, support and MikroTik routers for internet service providers in Nigeria, under one login.",
@@ -339,9 +339,9 @@
     "name": "Strata",
     "layer": "paas",
     "need": "Strata",
-    "headline": "Hosting for apps, from code.",
-    "intro": "Strata is a hosting platform for developers. You bring the code, and Strata builds it and runs it.",
-    "short": "Hosting for developers. You bring the code and Strata runs it.",
+    "headline": "You push. It runs.",
+    "intro": "Strata is where your code becomes a running app. Bring the code, and Strata builds it, hosts it and keeps the servers out of your way.",
+    "short": "App hosting for developers. Bring the code, and Strata builds and runs it.",
     "alt": "Layers of a platform with an app landing on top",
     "metaTitle": "Strata: app hosting for developers",
     "metaDescription": "Strata is a hosting platform for developers. You bring the code, and Strata builds it and runs it. Metasoft maintains the servers.",
@@ -349,11 +349,11 @@
     "features": [
       [
         "Deploy",
-        "Send your code to Strata and it builds the app."
+        "Send your code to Strata, and it builds the app."
       ],
       [
         "Hosting",
-        "Strata runs the app. We maintain the servers it runs on."
+        "Strata runs the app on servers we maintain."
       ]
     ],
     "site": null,
@@ -366,9 +366,9 @@
     "name": "Monitoring",
     "layer": "paas",
     "need": "monitoring",
-    "headline": "See the state of your apps and servers.",
-    "intro": "Our observability and monitoring system collects information from your systems and shows it in one place.",
-    "short": "Shows which apps and servers are running, slow or down.",
+    "headline": "Know what’s up, slow or down.",
+    "intro": "One view of every app and server you run. See the state of each system now, and what it was doing before something went wrong.",
+    "short": "One view of your apps and servers: what’s running, what’s slow and what’s down.",
     "alt": "A field of moving bars with one spiking in orange",
     "metaTitle": "App and server monitoring",
     "metaDescription": "Metasoft’s monitoring and observability system shows which apps and servers are running, slow or down, and what a system was doing before a fault.",
@@ -376,11 +376,11 @@
     "features": [
       [
         "Monitoring",
-        "Shows which apps and servers are running, slow or down."
+        "The live state of your apps and servers: running, slow or down."
       ],
       [
         "Observability",
-        "Shows what a system was doing, so your team can look for the cause of a fault."
+        "A record of what each system was doing, so your team can trace a fault to its cause."
       ]
     ],
     "site": null,
@@ -393,9 +393,9 @@
     "name": "Browlk",
     "layer": "iaas",
     "need": "Browlk",
-    "headline": "Cloud infrastructure.",
-    "intro": "Browlk sells servers, storage and networking in the cloud. You decide what runs on them, and we maintain the machines.",
-    "short": "Cloud servers, storage and networking, on demand.",
+    "headline": "Infrastructure on your terms.",
+    "intro": "Browlk is cloud infrastructure for teams that want control. You decide what runs on the servers, storage and networks. We look after the machines underneath.",
+    "short": "Cloud servers, storage and networking, under your control.",
     "alt": "Server racks with blinking lights and storage blocks",
     "metaTitle": "Browlk: cloud servers, storage and networking",
     "metaDescription": "Browlk provides servers, storage and networking in the cloud. You decide what runs on them, and Metasoft maintains the machines.",
@@ -403,11 +403,11 @@
     "features": [
       [
         "Servers",
-        "Cloud servers that you control."
+        "Cloud servers you control from the operating system up."
       ],
       [
         "Storage and networking",
-        "Space for your data, and the connections between your servers."
+        "Room for your data, and the connections between your servers."
       ]
     ],
     "site": null,
@@ -420,21 +420,21 @@
     "name": "Servers",
     "layer": "iaas",
     "need": "a server",
-    "headline": "We sell servers.",
-    "intro": "Tell us what the server has to run, and we’ll send you a price.",
-    "short": "We sell servers.",
+    "headline": "Hardware you own.",
+    "intro": "Some workloads belong on your own machine, in your own building. Tell us what the server has to do, and we’ll recommend one and send you a price.",
+    "short": "Physical servers for your office, site or data centre.",
     "alt": "Three rack servers stacked with blinking lights",
     "metaTitle": "Buy a server for your office or data centre",
     "metaDescription": "Metasoft sells servers for offices, sites and data centres. Tell us what the server has to run, and we send you a price.",
     "isApp": false,
     "features": [
       [
-        "Sales",
-        "Buy a server for your office, site or data centre. It belongs to you."
+        "Server sales",
+        "A server for your office, site or data centre. You own it outright."
       ],
       [
         "Network and firewall",
-        "We also install networks and configure firewalls, if the server needs them."
+        "Need it connected and protected? Our network team can do both."
       ]
     ],
     "site": null,

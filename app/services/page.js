@@ -7,7 +7,7 @@ export default function Services() {
   return (
     <>
       <Facts graph={[crumbs(['Services', '/services'])]} />
-      <section className="list"><Top /><h1>services</h1><p>We build, host, secure and connect systems, and audit the ones you already have.</p></section>
+      <section className="list"><Top /><h1>services</h1><p>Six disciplines, one team. Bring us in for a single layer or the full depth.</p></section>
       <section className="work"><h2 className="sr">All services</h2><ServiceRows /></section>
       <Brief />
     </>

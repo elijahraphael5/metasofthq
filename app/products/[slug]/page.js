@@ -26,7 +26,7 @@ export default async function Product({ params }) {
         <div>
           <div>
             <h2>{p.headline}</h2><p>{p.intro}</p>
-            <div className="acts"><a className="btn" href="#brief">Ask about {['monitoring', 'servers'].includes(slug) ? slug : p.name}</a>{p.site ? <a className="btn quiet" href={p.site.url}>Visit {p.site.name}</a> : <a className="btn quiet" href="#features">What it does</a>}</div>
+            <div className="acts"><a className="btn" href="#brief">Talk to us about {['monitoring', 'servers'].includes(slug) ? slug : p.name}</a>{p.site ? <a className="btn quiet" href={p.site.url}>Visit {p.site.name}</a> : <a className="btn quiet" href="#features">What it does</a>}</div>
           </div>
           <div className="pic"><Drawing name={slug} label={p.alt} /></div>
         </div>
